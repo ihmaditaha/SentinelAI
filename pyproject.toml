@@ -1,0 +1,17 @@
+[project]
+name = "sentinelai"
+version = "0.1.0"
+description = "Une plateforme SOC intelligente de bout en bout capable d’automatiser la détection d’intrusions réseau et d’assister l’investigation des incidents de sécurité via une architecture IA hybride (ML classique + Multi-Agents LLM/RAG)."
+readme = "README.md"
+authors = [
+    { name = "ihmaditaha", email = "ihmaditaha1@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+sentinelai = "sentinelai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
